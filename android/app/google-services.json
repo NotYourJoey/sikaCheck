@@ -1,0 +1,29 @@
+{
+    "project_info": {
+      "project_number": "187355846891",
+      "project_id": "sikacheck-a123",
+      "storage_bucket": "sikacheck-a123.firebasestorage.app"
+    },
+    "client": [
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:187355846891:android:0062d435ede765ab9f06ae",
+          "android_client_info": {
+            "package_name": "com.codeblooded.sikacheck"
+          }
+        },
+        "oauth_client": [],
+        "api_key": [
+          {
+            "current_key": "AIzaSyB4CZQXoRVy4QrpTLlt_kjAfodjXyX820Q"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": []
+          }
+        }
+      }
+    ],
+    "configuration_version": "1"
+  }
